@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "DocConnect",
-    "slug": "vikrant-mahantare",
+    "slug": "vikrant-mahantare1",
     "owner": "vikrantm43s-team",
     "version": "1.0.0",
     "scheme": "docconnect",
@@ -18,7 +18,7 @@
         "origin": false
       },
       "eas": {
-        "projectId": "f3717dde-ff49-453c-99c7-a1d97e9d08da"
+        "projectId": "47d9ff1c-3e14-4eec-9894-77d71519efef"
       }
     }
   }
