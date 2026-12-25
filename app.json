@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "DocConnect",
+    "slug": "vikrant-mahantare",
+    "owner": "vikrantm43s-team",
+    "version": "1.0.0",
+    "scheme": "docconnect",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.docconnect.app"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "f3717dde-ff49-453c-99c7-a1d97e9d08da"
+      }
+    }
+  }
+}
